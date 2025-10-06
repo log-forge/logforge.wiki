@@ -1,5 +1,3 @@
-# LogForge Overview
-
 LogForge gives self-hosted teams real-time visibility into Docker workloads, rule-based alerting, and guardrailed remediation from a single UI. The platform is made of four collaborating services plus a Watchtower-based auto-updater:
 
 | Component | Role | Key Responsibilities |
